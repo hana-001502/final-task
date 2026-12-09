@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button onclick="sayhello()">اضغط هنا للترحيب </button>
+    <p><strong>الاسم:</strong>هنا خالد السعيد الزكي</p>
+    <p><strong>الرقم الجامعي:</strong>2504152</p>
+    <h1>روبوتات الدردشه</h1>
+    <p>روبوتات الدردشه هي برامج ذكاءاصطناعي تحاكي المحادثه البشريه وترد علي اسئله المستخدمين</p>
+    <h2>ماهي روبوتات الدردشه؟</h2>
+    <p>هي انظمه تعتمد علي الذكاء الاصطناعي لفهم كلام المستخدم والرد عليه بشكل تلقائي وسريع</p>
+    <h2>انواعها</h2>
+    <p>منها روبوتات تعتمد علي قواعد ثابته،ومنها روبوتات تتعلم من المحادثات باستخدام الذكاء الاصطناعي</p>
+    <h2>استخداماتها</h2>
+    <p>تستخدم في خدمه العملاء والتعليم والرعايه الصحيه لتوفير ردود سريعه علي مدار اليوم</p>
+   
+   <button onclick="changeColor()">تغيير لون الخلفيه</button>
+   <br><br>
+    <input type="number" id="score"placeholder="ادخل الدرجه">
+   <button onclick="checkgrade()">اضغط للحصول علي النتيجه </button>
+   <p id="result">النتيجه</p>
+   <script>
+function sayhello(){
+    alert("اهلا بيك")
+}
+    function changeColor(){
+document.body.style.background="lightyellow";
+    }
+function checkgrade(){
+    let deger= Number(document.getElementById("score").value)
+    if(deger>=50){
+        document.getElementById("result").innerText="الطالب ناجح"
+    
+    }
+    else{
+        document.getElementById("result").innerText="الطالب راسب"
+    }
+}
+
+   </script>
+</body
+</html>
